@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "plugins": [
+    {
+      "id": "omp-cpa-quota-bridge",
+      "name": "OMP CPA Quota Bridge",
+      "description": "Codex and AI Vital quota bridge for CPA",
+      "author": "JazMaybe",
+      "version": "0.8.0",
+      "install": {
+        "type": "direct",
+        "artifacts": [
+          {
+            "goos": "linux",
+            "goarch": "arm64",
+            "size": 4864792,
+            "sha256": "7a7c1d2ac0476c3160de71d412bc999120a5ebd7e5f7136c31590ee1deaa5bbb",
+            "url": "https://github.com/jazzzzmaybe/omp-cpa-quota-bridge-dist/releases/download/v0.8.0/omp-cpa-quota-bridge-v0.8.0.zip"
+          }
+        ]
+      },
+      "versions": []
+    }
+  ]
+}
